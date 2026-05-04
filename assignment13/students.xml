@@ -1,0 +1,16 @@
+<?xml version = "1.0"?> 
+<?xml-stylesheet type = "text/xsl" href = "students.xsl"?> 
+<class> 
+   <student rollno = "10"> 
+      <firstname>snehal</firstname> 
+      <marks>98</marks> 
+   </student> 
+   <student rollno = "11"> 
+      <firstname>priya</firstname> 
+      <marks>80</marks> 
+   </student> 
+   <student rollno = "13"> 
+      <firstname>Jasvir</firstname>
+      <marks>50</marks> 
+   </student> 
+</class>

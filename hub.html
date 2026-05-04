@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Tech Assignments Hub</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-hover: #4338ca;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg);
+            background-image: 
+                radial-gradient(circle at 0% 0%, rgba(79, 70, 229, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 100% 100%, rgba(16, 185, 129, 0.03) 0%, transparent 50%);
+            color: var(--text-main);
+            margin: 0;
+            padding: 60px 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: -0.04em;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .assignments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .assignment-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 32px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .assignment-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .assignment-card h2 {
+            font-size: 1.25rem;
+            margin: 0 0 12px 0;
+            color: var(--text-main);
+        }
+
+        .assignment-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .button-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .btn {
+            padding: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.2s;
+        }
+
+        .btn-no-css {
+            background-color: #f1f5f9;
+            color: #475569;
+            border: 1px solid var(--border);
+        }
+
+        .btn-no-css:hover {
+            background-color: #e2e8f0;
+        }
+
+        .btn-with-css {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-with-css:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>Assignments Hub</h1>
+            <p>Snehal Ranjeet Dalavi | Roll No: 10</p>
+            <p style="margin-top: 5px; opacity: 0.8; font-size: 0.95rem;">Guided by: Prof. S. S. Kore</p>
+        </div>
+
+        <div class="assignments-grid">
+            <!-- Assignment 2 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 2: Static Webpage</h2>
+                    <p>Basic HTML text formatting elements and structure.</p>
+                </div>
+                <div class="button-group">
+                    <a href="assignment2/basic.html" class="btn btn-no-css">Raw HTML</a>
+                    <a href="assignment2/css_version.html" class="btn btn-with-css">With CSS</a>
+                </div>
+            </div>
+
+            <!-- Assignment 3 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 3: Text Formatting</h2>
+                    <p>Ordered, unordered lists and media integration.</p>
+                </div>
+                <div class="button-group">
+                    <a href="assignment3/basic.html" class="btn btn-no-css">Raw HTML</a>
+                    <a href="assignment3/css_version.html" class="btn btn-with-css">With CSS</a>
+                </div>
+            </div>
+
+            <!-- Assignment 4 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 4: List Tags</h2>
+                    <p>User input forms and various input types.</p>
+                </div>
+                <div class="button-group">
+                    <a href="assignment4/basic.html" class="btn btn-no-css">Raw HTML</a>
+                    <a href="assignment4/css_version.html" class="btn btn-with-css">With CSS</a>
+                </div>
+            </div>
+
+            <!-- Assignment 5 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 5: Links & Images</h2>
+                    <p>Clickable image maps and external resource linking.</p>
+                </div>
+                <div class="button-group">
+                    <a href="assignment5/basic.html" class="btn btn-no-css">Basic</a>
+                    <a href="assignment5/css_version.html" class="btn btn-with-css">Interactive</a>
+                </div>
+            </div>
+
+            <!-- Assignment 6 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 6: Frameset</h2>
+                    <p>Layout structure using HTML Frames and vertical/horizontal splits.</p>
+                </div>
+                <div class="button-group">
+                    <a href="assignment 6/index.html" class="btn btn-no-css">Raw Frames</a>
+                    <a href="assignment 6/css_version.html" class="btn btn-with-css">With CSS</a>
+                </div>
+            </div>
+             <!-- Assignment 7 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 7: Link Tag</h2>
+                    <p>Demonstrates the use of external stylesheets, Google Fonts, and favicons.</p>
+                </div>
+                <div class="button-group">
+                    <a href="assignment8/basic.html" class="btn btn-no-css">Raw HTML</a>
+                    <a href="assignment8/index.html" class="btn btn-with-css">With CSS</a>
+                </div>
+            </div>
+
+            <!-- Assignment 8 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 8: College Timetable</h2>
+                    <p>A complex table structure using rowspan and colspan with modern styling.</p>
+                </div>
+                <div class="button-group">
+                    <a href="table/timetableDYP.html" class="btn btn-no-css">Original</a>
+                    <a href="table/timetable_new.html" class="btn btn-with-css">Attractive</a>
+                </div>
+            </div>
+
+           
+
+            <!-- Assignment 9 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 9: Employee Registration</h2>
+                    <p>Employee registration form with validation and various input types.</p>
+                </div>
+                <div class="button-group">
+                    <a href="assignment9/basic.html" class="btn btn-no-css">Basic Form</a>
+                    <a href="assignment9/css_version.html" class="btn btn-with-css">Modern UI</a>
+                </div>
+            </div>
+
+            <!-- Assignment 10 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 10: Resume Hub</h2>
+                    <p>Modern resume layout with profile sidebar, skill bars, and professional grid.</p>
+                </div>
+                <div class="button-group">
+                    <a href="assignment10/basic.html" class="btn btn-no-css">Basic Resume</a>
+                    <a href="assignment10/css_version.html" class="btn btn-with-css">Modern UI</a>
+                </div>
+            </div>
+
+            <!-- Assignment 11 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 11: XML with CSS</h2>
+                    <p>Displaying XML data (Books) using an external CSS stylesheet.</p>
+                </div>
+                <div class="button-group" style="grid-template-columns: 1fr;">
+                    <a href="assignment11/Books.xml" class="btn btn-with-css" target="_blank">View Output</a>
+                </div>
+            </div>
+
+            <!-- Assignment 12 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 12: XML with XSLT (CD Catalog)</h2>
+                    <p>Transforming XML CD catalog data into an HTML table using XSLT.</p>
+                </div>
+                <div class="button-group" style="grid-template-columns: 1fr;">
+                    <a href="assignment12/cdcatlog_output.htm" class="btn btn-with-css">View Output</a>
+                </div>
+            </div>
+
+            <!-- Assignment 13 -->
+            <div class="assignment-card">
+                <div>
+                    <h2>Assignment 13: XML with XSLT (Students)</h2>
+                    <p>Displaying student records from XML using XSLT transformation.</p>
+                </div>
+                <div class="button-group" style="grid-template-columns: 1fr;">
+                    <a href="assignment13/students_output.htm" class="btn btn-with-css">View Output</a>
+                </div>
+            </div>
+
+            <!-- Footer -->
+             <div class="footer">
+                2026 Snehal Dalavi. All Rights Reserved.
+             </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
+ 
+
+
+           
